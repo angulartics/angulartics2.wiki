@@ -47,4 +47,4 @@ const ROUTES: Routes = [
 })
 ```
 
-### For information on how to use the tracking in a component or in a template check out the documentation for [Tracking Events](#).
+### _For detailed instructions on how to send tracking events in a component or in a template check out the documentation for [Tracking Events](https://github.com/angulartics/angulartics2/wiki/Tracking-Events)._
