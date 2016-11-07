@@ -88,24 +88,4 @@ If you need event label, you can use
 <div angulartics2On="click" angularticsEvent="DownloadClick" angularticsCategory="{{ song.name }}" [angularticsProperties]="{label: 'Fall Campaign'}"></div>
 ```
 
-
-## Tracking events in the code
-Import Angulartics2
-```ts
-import { Angulartics2 } from 'angulartics2';
-```
-and inject it
-```ts
-constructor(angulartics2: Angulartics2) {}
-```
-
-Then you can use
-```ts
-this.angulartics2.eventTrack.next({ action: 'myAction', properties: { category: 'myCategory' }});
-```
-
-If you need event label, you can use
-
-```ts
-this.angulartics2.eventTrack.next({ action: 'myAction', properties: { category: 'myCategory', label: 'myLabel' }});
-```
+### _For detailed instructions on how to send tracking events in a component or in a template check out the documentation for [Tracking Events](https://github.com/angulartics/angulartics2/wiki/Tracking-Events)._
