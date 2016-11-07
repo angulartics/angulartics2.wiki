@@ -1,3 +1,5 @@
+You made it to the documentation for Angulartics2!  Below you'll find a list of all the great documentation we have for each provider.
+
 ### Provider Documentation
 
 * [Google Analytics](https://github.com/angulartics/angulartics2/wiki/Google-Analytics)
