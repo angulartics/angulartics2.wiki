@@ -11,4 +11,4 @@
 
 ### Integration
 
-* [Event Tracking](https://github.com/angulartics/angulartics2/wiki/Event-Tracking)
+* [Event Tracking](https://github.com/angulartics/angulartics2/wiki/Tracking-Events)
