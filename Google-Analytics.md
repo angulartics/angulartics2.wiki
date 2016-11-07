@@ -58,34 +58,4 @@ const ROUTES: Routes = [
 })
 ```
 
-
-## Tracking events
-
-To track events you can inject the directive ```angulartics2On``` into any component and use the attributes ```angulartics2On```, ```angularticsEvent``` and ```angularticsCategory```:
-
-
-```ts
-// component
-import { Component } from '@angular/core';
-
-@Component({
-  selector: 'song-download-box',
-  template: `<div angulartics2On="click" angularticsEvent="DownloadClick" angularticsCategory="{{ song.name }}"></div>`,
-})
-export class SongDownloadBox {}
-
-import { NgModule } from '@angular/core';
-import { Angulartics2On } from 'angulartics2';
-
-@NgModule({
-  imports: [],
-  declarations: [ SongDownloadBox, Angulartics2On ]
-})
-```
-
-If you need event label, you can use
-```html
-<div angulartics2On="click" angularticsEvent="DownloadClick" angularticsCategory="{{ song.name }}" [angularticsProperties]="{label: 'Fall Campaign'}"></div>
-```
-
 ### _For detailed instructions on how to send tracking events in a component or in a template check out the documentation for [Tracking Events](https://github.com/angulartics/angulartics2/wiki/Tracking-Events)._
