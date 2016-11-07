@@ -8,3 +8,7 @@
 * Segment
 * Baidu Analytics
 * Facebook Pixel
+
+### Integration
+
+* [Event Tracking](https://github.com/angulartics/angulartics2/wiki/Event-Tracking)
