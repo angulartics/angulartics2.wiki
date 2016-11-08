@@ -55,6 +55,6 @@ Now is the time to setup tracking for the tags in GTM.  [Here is a great post](h
 2. Add Universal Analytics + Tracking ID from GA
 3. Create a new "Fire On" trigger (Custom Event) that tracks the `Page View` (for `pageTrack()`)
 
-Make sure to debug it and make sure its working.
+Make sure to debug it :D
 
 ### _For detailed instructions on how to send tracking events in a component or in a template check out the documentation for [Tracking Events](https://github.com/angulartics/angulartics2/wiki/Tracking-Events)._
