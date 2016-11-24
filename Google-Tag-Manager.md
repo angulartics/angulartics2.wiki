@@ -8,7 +8,7 @@ Bootstrapping the application with ```Angulartics2``` as provider and injecting 
 
 ```ts
 // component
-import { Angulartics2 } from 'angulartics2';
+import { Angulartics2GoogleTagManager } from 'angulartics2';
 import { Component } from '@angular/core';
 
 @Component({
@@ -16,7 +16,7 @@ import { Component } from '@angular/core';
   template: `<router-outlet></router-outlet>`
 })
 export class AppComponent {
-  constructor(angulartics2: Angulartics2) {}
+  constructor(angulartics2GoogleTagManager: Angulartics2GoogleTagManager) {}
 }
 
 // bootstrap
