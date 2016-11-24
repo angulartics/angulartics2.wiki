@@ -8,8 +8,7 @@ Bootstrapping the application with ```Angulartics2``` as provider and injecting 
 
 ```ts
 // component
-import { Angulartics2Module } from 'angulartics2';
-import { Angulartics2GoogleTagManager } from 'angulartics2/dist/providers';
+import { Angulartics2 } from 'angulartics2';
 import { Component } from '@angular/core';
 
 @Component({
@@ -17,15 +16,14 @@ import { Component } from '@angular/core';
   template: `<router-outlet></router-outlet>`
 })
 export class AppComponent {
-  constructor(angulartics2: Angulartics2, angulartics2GoogleTagManager: Angulartics2GoogleTagManager) {}
+  constructor(angulartics2: Angulartics2) {}
 }
 
 // bootstrap
 import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
 import { RouterModule, Routes } from '@angular/router';
-import { Angulartics2Module } from 'angulartics2';
-import { Angulartics2GoogleTagManager } from 'angulartics2/dist/providers';
+import { Angulartics2Module, Angulartics2GoogleTagManager } from 'angulartics2';
 
 const ROUTES: Routes = [
   { path: '',      component: HomeComponent },
@@ -37,13 +35,10 @@ const ROUTES: Routes = [
     BrowserModule,
     RouterModule.forRoot(ROUTES),
 
-    Angulartics2Module.forRoot()
+    Angulartics2Module.forRoot([ Angulartics2GoogleTagManager ])
   ],
   declarations: [ AppComponent ],
-  bootstrap: [ AppComponent ],
-  providers: [
-    Angulartics2GoogleTagManager
-  ]
+  bootstrap: [ AppComponent ]
 })
 ```
 
