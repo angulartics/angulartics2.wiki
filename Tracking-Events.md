@@ -11,11 +11,13 @@ import { Component } from '@angular/core';
 export class SongDownloadBox {}
 
 import { NgModule } from '@angular/core';
-import { Angulartics2On } from 'angulartics2';
+import { Angulartics2Module } from 'angulartics2';
 
 @NgModule({
-  imports: [],
-  declarations: [ SongDownloadBox, Angulartics2On ]
+  imports: [
+    Angulartics2Module.forChild()
+  ],
+  declarations: [ SongDownloadBox ]
 })
 ```
 
