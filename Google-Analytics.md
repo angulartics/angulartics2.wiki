@@ -19,7 +19,7 @@ Bootstrapping the application with ```Angulartics2``` as provider and injecting 
 
 ```ts
 // component
-import { Angulartics2, Angulartics2GoogleAnalytics } from 'angulartics2';
+import { Angulartics2 } from 'angulartics2';
 import { Component } from '@angular/core';
 
 @Component({
@@ -27,7 +27,7 @@ import { Component } from '@angular/core';
   template: `<router-outlet></router-outlet>` // Or what your root template is.
 })
 export class AppComponent {
-  constructor(angulartics2: Angulartics2, angulartics2GoogleAnalytics: Angulartics2GoogleAnalytics) {}
+  constructor(angulartics2: Angulartics2) {}
 }
 
 // bootstrap
@@ -46,13 +46,10 @@ const ROUTES: Routes = [
     BrowserModule,
     RouterModule.forRoot(ROUTES),
 
-    Angulartics2Module.forRoot()
+    Angulartics2Module.forRoot([ Angulartics2GoogleAnalytics ])
   ],
   declarations: [ AppComponent ],
-  bootstrap: [ AppComponent ],
-  providers: [
-    Angulartics2GoogleAnalytics
-  ]
+  bootstrap: [ AppComponent ]
 })
 ```
 
