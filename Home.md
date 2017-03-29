@@ -10,3 +10,4 @@ You made it to the documentation for Angulartics2!  Below you'll find a list of 
 * Segment
 * Baidu Analytics
 * Facebook Pixel
+* Application Insights
