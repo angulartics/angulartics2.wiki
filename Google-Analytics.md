@@ -1,3 +1,8 @@
+__The wiki is being deprecated.__ Please see the [project home](https://github.com/angulartics/angulartics2) or the [provider folder](https://github.com/angulartics/angulartics2/tree/master/src/lib/providers) for documentation
+
+----------------------
+
+
 ## Minimal setup for Google Analytics
 
 Add the full tracking code from Google Tag Manager to the beginning of your body tag.
