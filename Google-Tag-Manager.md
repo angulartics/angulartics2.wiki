@@ -1,4 +1,4 @@
-__The wiki is being deprecated.__ Please see the [project home](https://github.com/angulartics/angulartics2) or the [provider folder](https://github.com/angulartics/angulartics2/tree/master/src/lib/providers) for documentation
+__The wiki is deprecated.__ Please see the [project home](https://github.com/angulartics/angulartics2) or the [provider folder](https://github.com/angulartics/angulartics2/tree/master/src/lib/providers) for documentation
 
 ----------------------
 
